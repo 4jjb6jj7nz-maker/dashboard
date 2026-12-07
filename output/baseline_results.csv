@@ -1,0 +1,6 @@
+model,ROC-AUC,PR-AUC,alerts,caught_defects,recall@10%,precision@10%
+Logistic (weight=None),0.547,0.061,48,1,0.038,0.021
+Logistic (weight=balanced),0.542,0.06,48,1,0.038,0.021
+RandomForest (weight=None),0.472,0.051,48,1,0.038,0.021
+RandomForest (weight=balanced),0.594,0.078,48,4,0.154,0.083
+Random (reference),0.509,0.063,48,3,0.115,0.062

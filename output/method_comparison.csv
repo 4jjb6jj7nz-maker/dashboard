@@ -1,0 +1,5 @@
+method,ROC-AUC,PR-AUC,alerts,caught_defects,recall,precision
+Control chart,0.529,0.068,48,3,0.115,0.062
+RandomForest,0.594,0.078,48,4,0.154,0.083
+LightGBM,0.586,0.069,48,2,0.077,0.042
+TabPFN,0.554,0.063,48,2,0.077,0.042
