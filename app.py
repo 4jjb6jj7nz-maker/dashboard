@@ -158,7 +158,7 @@ with tab_detail:
 
 # ④ SPC 한계 설계 ---------------------------------------------------------------
 with tab_spc:
-    st.subheader("SPC 관리한계 설계 — 어떤 산포로, 몇 σ로 한계를 잡을 것인가")
+    st.subheader("SPC 관리한계 설계")
     if spc is None:
         st.warning("spc_limit_design.ipynb 노트북을 먼저 실행하세요 (output/spc_design.csv 필요).")
     else:
